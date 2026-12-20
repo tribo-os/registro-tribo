@@ -3,7 +3,7 @@
   "uuid": "15c52f79-5abc-431d-8308-f307efd51053",
   "id": "tribo-os--15c52f795abc431d8308f307efd51053",
   "nome": "Assistente de instalação do Tribo OS",
-  "versao": "1.0.0",
+  "versao": "1.0.1",
   "categoria": "Sistema",
   "descricao": "Interface carregada pela mídia de instalação do Tribo OS.",
   "licenca": "BSD-2-Clause",
@@ -14,6 +14,6 @@
   "dependencias": [],
   "permissoes": [],
   "repositorio": "tribo-os/instalador",
-  "commit": "613f1cb5e440fdc248a9fb908017a2ca813b5015",
-  "sha256": "bc95dbacac7e61cb501d96ebaa598992f8ffacf4fb2e56a958d6b1affd335c78"
+  "commit": "18669e4f3c0217f8c3a48c7cac8a317f7cc55fab",
+  "sha256": "5b7fab2a2547be886272ba31903ff1acae19d9e90489f0c2f65e466bfb28108d"
 }
